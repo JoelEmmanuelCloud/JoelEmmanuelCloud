@@ -17,6 +17,7 @@
 I design and ship full-stack, cloud, and blockchain systems end to end — from production APIs and CI/CD pipelines to smart contracts and RAG applications. Recent focus: production engineering (SRE practices, observability, load testing) and AI-agent infrastructure on-chain.
 
 - 🔭 Currently building **[Aegis Protocol](https://github.com/JoelEmmanuelCloud/aegis-protocol)** — an on-chain accountability layer for AI agents
+- 🌱 Contributing to **[Apache Airflow](https://github.com/JoelEmmanuelCloud/airflow)** through the MLH Open Source Fellowship — proposed per-executor health reporting, posted to the dev mailing list
 - 🏆 Competed at **MLH Production Engineering Hackfest**, **ETHGlobal Open Agents (Ghent)**, **ETHGlobal Unite**, and **ETHGlobal x Avail**
 - ☁️ AWS Certified — Cloud Practitioner & AI Practitioner
 - 🌍 Based in Kitchener, Canada — working with teams across North America, South America, and Europe
@@ -27,6 +28,7 @@ I design and ship full-stack, cloud, and blockchain systems end to end — from 
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[Apache Airflow – Per-Executor Health Reporting](https://github.com/JoelEmmanuelCloud/airflow)** | Open source proposal through the MLH Open Source Fellowship, adding per-executor health reporting so operators can see when a Celery broker or Kubernetes pod manager has gone unhealthy. Posted to dev@airflow.apache.org, backed by a maintainer | Python · Apache Airflow |
 | **[Aegis Protocol](https://github.com/JoelEmmanuelCloud/aegis-protocol)** | On-chain accountability layer letting AI agents prove what they decided and why, with enforceable consequences. Built at ETHGlobal, live at [app.aegisprotocol.uk](https://app.aegisprotocol.uk) | NestJS · Solidity · 0G Storage/Compute · Gensyn AXL · ENS |
 | **[PE Hackathon URL Shortener](https://github.com/JoelEmmanuelCloud/pe-hackathon)** | Production-grade URL shortener demonstrating SRE practices — horizontal scaling, Redis caching, Prometheus/Grafana observability, k6 load testing | Flask · PostgreSQL · Redis · Nginx · Docker |
 | **[Nomba Shield](https://github.com/JoelEmmanuelCloud/nomba-shield)** | KYC-gated virtual account system built on the Nomba payments API | TypeScript · Node.js |
