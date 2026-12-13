@@ -2,7 +2,7 @@
 
 # Hi, I'm Joel 👋
 
-### Software Engineer building reliable products and scalable systems
+### Software Engineer | Full-Stack and AI | TypeScript, Python, AWS
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-joelemmanuel.dev-0A66C2?style=flat-square&logo=vercel&logoColor=white)](https://www.joelemmanuel.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joel-emmanuel-149708202/)
@@ -14,13 +14,14 @@
 
 ### About
 
-I design and ship full-stack, cloud, and blockchain systems end to end — from production APIs and CI/CD pipelines to smart contracts and RAG applications. Recent focus: production engineering (SRE practices, observability, load testing) and AI-agent infrastructure on-chain.
+I build full-stack and AI systems end to end, from production APIs and React front ends to RAG pipelines, LLM features on AWS, and smart contracts. I like owning a feature from design through deployment and monitoring.
 
-- 🔭 Currently building **[Aegis Protocol](https://github.com/JoelEmmanuelCloud/aegis-protocol)** — an on-chain accountability layer for AI agents
-- 🌱 Contributing to **[Apache Airflow](https://github.com/JoelEmmanuelCloud/airflow)** through the MLH Open Source Fellowship — proposed per-executor health reporting, posted to the dev mailing list
+- 💼 Built AI and full-stack systems at **Compass UOL** for enterprise and public-sector clients, including a case-tracking AI chatbot for the São Paulo labor court (TRT-2) and a RAG search system for Universidade de São Paulo
+- 🌱 Contributed to **[Apache Airflow](https://github.com/JoelEmmanuelCloud/airflow)** through the MLH Open Source Fellowship: merged per-executor health reporting scaffolding ([#76410](https://github.com/apache/airflow/pull/76410)) and a TypeScript SDK fix ([#77587](https://github.com/apache/airflow/pull/77587))
+- 🔭 Built **[Aegis Protocol](https://github.com/JoelEmmanuelCloud/aegis-protocol)** at ETHGlobal Open Agents, an on-chain accountability layer for AI agents
 - 🏆 Competed at **MLH Production Engineering Hackfest**, **ETHGlobal Open Agents (Ghent)**, **ETHGlobal Unite**, and **ETHGlobal x Avail**
-- ☁️ AWS Certified — Cloud Practitioner & AI Practitioner
-- 🌍 Based in Kitchener, Canada — working with teams across North America, South America, and Europe
+- ☁️ AWS Certified AI Practitioner
+- 🌍 Based in Kitchener, Canada. Open to remote full-stack and AI roles, available for US hours
 
 ---
 
@@ -28,7 +29,7 @@ I design and ship full-stack, cloud, and blockchain systems end to end — from 
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Apache Airflow – Per-Executor Health Reporting](https://github.com/JoelEmmanuelCloud/airflow)** | Open source proposal through the MLH Open Source Fellowship, adding per-executor health reporting so operators can see when a Celery broker or Kubernetes pod manager has gone unhealthy. Posted to dev@airflow.apache.org, backed by a maintainer | Python · Apache Airflow |
+| **[Apache Airflow: Per-Executor Health Reporting](https://github.com/JoelEmmanuelCloud/airflow)** | Per-executor health reporting through the MLH Open Source Fellowship, so operators can see when a Celery broker or Kubernetes pod manager has gone unhealthy. Scaffolding merged in [#76410](https://github.com/apache/airflow/pull/76410); also tested the new TypeScript SDK and merged a fix in [#77587](https://github.com/apache/airflow/pull/77587) | Python · TypeScript · Apache Airflow |
 | **[Aegis Protocol](https://github.com/JoelEmmanuelCloud/aegis-protocol)** | On-chain accountability layer letting AI agents prove what they decided and why, with enforceable consequences. Built at ETHGlobal, live at [app.aegisprotocol.uk](https://app.aegisprotocol.uk) | NestJS · Solidity · 0G Storage/Compute · Gensyn AXL · ENS |
 | **[PE Hackathon URL Shortener](https://github.com/JoelEmmanuelCloud/pe-hackathon)** | Production-grade URL shortener demonstrating SRE practices — horizontal scaling, Redis caching, Prometheus/Grafana observability, k6 load testing | Flask · PostgreSQL · Redis · Nginx · Docker |
 | **[Nomba Shield](https://github.com/JoelEmmanuelCloud/nomba-shield)** | KYC-gated virtual account system built on the Nomba payments API | TypeScript · Node.js |
