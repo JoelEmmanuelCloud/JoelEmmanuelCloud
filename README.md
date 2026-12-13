@@ -21,7 +21,7 @@ I build full-stack and AI systems end to end, from production APIs and React fro
 - 🔭 Built **[Aegis Protocol](https://github.com/JoelEmmanuelCloud/aegis-protocol)** at ETHGlobal Open Agents, an on-chain accountability layer for AI agents
 - 🏆 Competed at **MLH Production Engineering Hackfest**, **ETHGlobal Open Agents (Ghent)**, **ETHGlobal Unite**, and **ETHGlobal x Avail**
 - ☁️ AWS Certified AI Practitioner
-- 🌍 Based in Kitchener, Canada. Open to remote full-stack and AI roles, available for US hours
+- 🌍 Open to remote full-stack and AI roles, available for US hours
 
 ---
 
